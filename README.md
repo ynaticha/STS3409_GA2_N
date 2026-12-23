@@ -37,4 +37,4 @@ All data cleaning steps and the core field definitions are **already built direc
 1. **Clone or download the GA2 repository** and confirm `app.R`, `johor_climate.csv`, and `renv.lock` are in the same directory.
 2. **Open R or RStudio** and set the working directory to the repository root:
    ```r
-   setwd("path/to/STS3409_N_Johor_Shiny")
+   setwd("path/to/STS3409_GA2_N")
