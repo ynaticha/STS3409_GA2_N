@@ -1,5 +1,7 @@
-# STS3409_GA2_N
-# Johor Climate Analytics (GA2 — Shiny Dashboard)
+
+# ADVANCED STATISTICAL INFERENCE AND ANOMALY DETECTION IN JOHOR, MALAYSIA
+
+Johor Climate Analytics (GA2 — Shiny Dashboard)
 
 An interactive **R Shiny** web application (`app.R`) for exploring daily climate data in the Johor Bahru area (NASA POWER MERRA-2, 2000–2024), fitting distributions via Maximum Likelihood Estimation (MLE), comparing Wald and profile likelihood confidence intervals, and inspecting model diagnostics.
 
